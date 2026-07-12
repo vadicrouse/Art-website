@@ -3,20 +3,31 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Art Website</title>
+    <title>Art Website | Contemporary Artist Portfolio</title>
     <meta
       name="description"
-      content="Art Website is a refined online portfolio for painting, sculpture, textile work, and selected studio projects."
+      content="Art Website is a contemporary artist portfolio for paintings, ceramic objects, textile studies, commissions, and studio inquiries."
     >
+    <meta property="og:title" content="Art Website">
+    <meta property="og:description" content="A contemporary artist portfolio for material-led paintings, objects, and textile studies.">
+    <meta property="og:image" content="assets/hero-studio.png">
     <link rel="preload" as="image" href="assets/hero-studio.png">
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
     <header class="site-header" aria-label="Primary">
       <a class="brand" href="#top" aria-label="Art Website home">Art Website</a>
-      <nav class="nav-links" aria-label="Site navigation">
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span class="sr-only">Menu</span>
+      </button>
+      <nav class="nav-links" id="site-nav" aria-label="Site navigation">
         <a href="#work">Work</a>
+        <a href="#collections">Collections</a>
         <a href="#studio">Studio</a>
+        <a href="#journal">Journal</a>
         <a href="#inquiries">Inquiries</a>
       </nav>
     </header>
@@ -26,16 +37,31 @@
         <img class="hero-image" src="assets/hero-studio.png" alt="A contemporary artist studio with canvases, sculpture, and pigment in warm window light.">
         <div class="hero-overlay"></div>
         <div class="hero-content">
-          <p class="eyebrow">Selected works and studio practice</p>
+          <p class="eyebrow">Contemporary material practice</p>
           <h1 id="hero-title">Art Website</h1>
           <p class="hero-copy">
-            A living portfolio for tactile abstraction, sculptural studies, and quiet material experiments.
+            Original paintings, ceramic objects, and textile studies shaped through layered surfaces,
+            quiet color, and evidence of the hand.
           </p>
           <div class="hero-actions" aria-label="Featured actions">
             <a class="button primary" href="#work">View Work</a>
-            <a class="button secondary" href="#inquiries">Request Portfolio</a>
+            <a class="button secondary" href="#inquiries">Start Inquiry</a>
           </div>
         </div>
+        <dl class="hero-facts" aria-label="Studio highlights">
+          <div>
+            <dt>2026</dt>
+            <dd>New collection</dd>
+          </div>
+          <div>
+            <dt>18</dt>
+            <dd>Works available</dd>
+          </div>
+          <div>
+            <dt>3</dt>
+            <dd>Material families</dd>
+          </div>
+        </dl>
       </section>
 
       <section class="intro-band" aria-label="Portfolio summary">
@@ -45,10 +71,40 @@
         <p>Commissions</p>
       </section>
 
-      <section class="section" id="work" aria-labelledby="work-title">
+      <section class="section split-section" id="collections" aria-labelledby="collections-title">
         <div class="section-heading">
-          <p class="eyebrow">Current selection</p>
-          <h2 id="work-title">Material-led work for considered spaces</h2>
+          <p class="eyebrow">Collections</p>
+          <h2 id="collections-title">Built around surfaces that remember touch</h2>
+        </div>
+        <div class="collection-list">
+          <article>
+            <span>01</span>
+            <h3>Field Notes</h3>
+            <p>Layered pigment works with graphite, paper grain, and blocks of saturated color.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>Vessels</h3>
+            <p>Small ceramic forms with irregular rims, oxide marks, and plinth-ready presence.</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>Weather Cloth</h3>
+            <p>Wall pieces made from linen, stitched paper, ink stains, and hand-dyed panels.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="work" aria-labelledby="work-title">
+        <div class="section-heading wide-heading">
+          <div>
+            <p class="eyebrow">Current selection</p>
+            <h2 id="work-title">Material-led work for considered spaces</h2>
+          </div>
+          <p>
+            Recent works move between pigment, clay, and cloth, with each piece documented for scale,
+            availability, and future collection notes.
+          </p>
         </div>
 
         <div class="filter-bar" aria-label="Filter works">
@@ -59,12 +115,16 @@
         </div>
 
         <div class="work-grid" aria-live="polite">
-          <article class="work-card" data-category="painting">
+          <article class="work-card featured-card" data-category="painting">
             <img src="assets/work-abstract.png" alt="Abstract mixed-media painting with translucent washes, graphite marks, red, green, and cobalt accents.">
             <div class="work-meta">
               <p class="work-type">Painting</p>
               <h3>Field Notes in Red</h3>
               <p>Layered pigment, graphite, and paper texture.</p>
+              <dl>
+                <div><dt>Scale</dt><dd>30 x 30 in</dd></div>
+                <div><dt>Status</dt><dd>Available</dd></div>
+              </dl>
             </div>
           </article>
 
@@ -74,6 +134,10 @@
               <p class="work-type">Object</p>
               <h3>Cobalt Vessel Study</h3>
               <p>Stoneware, oxide marks, and hand-shaped edges.</p>
+              <dl>
+                <div><dt>Scale</dt><dd>14 in tall</dd></div>
+                <div><dt>Status</dt><dd>Available</dd></div>
+              </dl>
             </div>
           </article>
 
@@ -83,6 +147,49 @@
               <p class="work-type">Textile</p>
               <h3>Stitched Weather</h3>
               <p>Linen, ink, dyed panels, and visible handwork.</p>
+              <dl>
+                <div><dt>Scale</dt><dd>42 x 52 in</dd></div>
+                <div><dt>Status</dt><dd>Hold</dd></div>
+              </dl>
+            </div>
+          </article>
+
+          <article class="work-card" data-category="painting">
+            <img src="assets/work-abstract.png" alt="A detail of an abstract painting with pigment layers and graphite marks.">
+            <div class="work-meta">
+              <p class="work-type">Painting</p>
+              <h3>Low Sun Study</h3>
+              <p>Small-format pigment study with warm paper tone.</p>
+              <dl>
+                <div><dt>Scale</dt><dd>16 x 20 in</dd></div>
+                <div><dt>Status</dt><dd>Available</dd></div>
+              </dl>
+            </div>
+          </article>
+
+          <article class="work-card" data-category="object">
+            <img src="assets/work-ceramic.png" alt="A ceramic vessel with hand-painted markings and visible clay texture.">
+            <div class="work-meta">
+              <p class="work-type">Object</p>
+              <h3>Plinth Object No. 4</h3>
+              <p>Hand-built clay with cobalt wash and charcoal linework.</p>
+              <dl>
+                <div><dt>Scale</dt><dd>9 in tall</dd></div>
+                <div><dt>Status</dt><dd>Sold</dd></div>
+              </dl>
+            </div>
+          </article>
+
+          <article class="work-card" data-category="textile">
+            <img src="assets/work-textile.png" alt="A close view of layered textile artwork with linen, ink, and stitched paper.">
+            <div class="work-meta">
+              <p class="work-type">Textile</p>
+              <h3>Panel for a Quiet Room</h3>
+              <p>Layered linen, inked paper, and visible stitch rhythm.</p>
+              <dl>
+                <div><dt>Scale</dt><dd>24 x 36 in</dd></div>
+                <div><dt>Status</dt><dd>Available</dd></div>
+              </dl>
             </div>
           </article>
         </div>
@@ -95,13 +202,45 @@
         </div>
         <div class="studio-copy">
           <p>
-            The work begins with surfaces that hold evidence: paper fibers, clay pressure, linen seams,
+            The work begins with surfaces that hold evidence: paper fibers, clay pressure, linen folds,
             pigment blooms, erased lines, and edges that remember the hand.
           </p>
           <p>
             Each series is built for close looking, from intimate studies to larger pieces suited for homes,
             hospitality spaces, and small collections.
           </p>
+          <ul class="process-list">
+            <li><span>Research</span> color, material, and site mood</li>
+            <li><span>Develop</span> studies, samples, and scale options</li>
+            <li><span>Place</span> finished works with documentation and care notes</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="journal-section" id="journal" aria-labelledby="journal-title">
+        <div class="section-heading wide-heading">
+          <div>
+            <p class="eyebrow">Journal</p>
+            <h2 id="journal-title">Exhibitions, releases, and studio updates</h2>
+          </div>
+          <a class="text-link" href="#inquiries">Join the collector list</a>
+        </div>
+        <div class="journal-grid">
+          <article>
+            <time datetime="2026-07">July 2026</time>
+            <h3>Summer studio release</h3>
+            <p>A small group of paintings and textile panels is now available for early inquiries.</p>
+          </article>
+          <article>
+            <time datetime="2026-08">August 2026</time>
+            <h3>Open studio appointments</h3>
+            <p>Private viewings are available for collectors, designers, and art consultants.</p>
+          </article>
+          <article>
+            <time datetime="2026-09">September 2026</time>
+            <h3>Commission calendar</h3>
+            <p>New commission slots open for custom scale paintings and site-responsive textile pieces.</p>
+          </article>
         </div>
       </section>
 
@@ -113,6 +252,10 @@
             Share the scale, mood, or material direction you have in mind. The studio will follow up with
             current availability and a concise portfolio.
           </p>
+          <div class="contact-lines">
+            <a href="mailto:hello@artwebsite.studio">hello@artwebsite.studio</a>
+            <span>Portfolio PDF available on request</span>
+          </div>
         </div>
         <form class="inquiry-form" action="mailto:hello@artwebsite.studio" method="post" enctype="text/plain">
           <label>
@@ -133,6 +276,15 @@
             </select>
           </label>
           <label>
+            Timeline
+            <select name="timeline">
+              <option>Just exploring</option>
+              <option>This month</option>
+              <option>Next 3 months</option>
+              <option>Flexible</option>
+            </select>
+          </label>
+          <label class="full-field">
             Message
             <textarea name="message" rows="5" required></textarea>
           </label>
@@ -143,7 +295,11 @@
 
     <footer class="site-footer">
       <p>Art Website</p>
-      <p>Original works, editions, and commissions.</p>
+      <div>
+        <a href="#work">Work</a>
+        <a href="#studio">Studio</a>
+        <a href="#inquiries">Inquiries</a>
+      </div>
     </footer>
 
     <script src="script.js"></script>

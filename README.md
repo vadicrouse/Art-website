@@ -1,5 +1,16 @@
 # Art Website
 
-A static artist portfolio website with a generated hero image, portfolio work tiles, studio notes, and an inquiry form.
+A static contemporary artist portfolio for paintings, ceramic objects, textile studies, commissions, and studio inquiries.
 
-Open `index.html` in a browser to view it locally. The site is made from plain HTML, CSS, and JavaScript, so it can be published with GitHub Pages or any static host.
+## Local Preview
+
+Open `index.html` in a browser. No build step is required.
+
+## Files
+
+- `index.html` - page structure and content
+- `styles.css` - responsive visual design
+- `script.js` - filtering and mobile navigation
+- `assets/` - generated artwork and hero imagery
+
+The site is ready for GitHub Pages or any static host.
