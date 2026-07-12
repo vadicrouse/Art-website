@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Art Website</title>
+    <meta
+      name="description"
+      content="Art Website is a refined online portfolio for painting, sculpture, textile work, and selected studio projects."
+    >
+    <link rel="preload" as="image" href="assets/hero-studio.png">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header" aria-label="Primary">
+      <a class="brand" href="#top" aria-label="Art Website home">Art Website</a>
+      <nav class="nav-links" aria-label="Site navigation">
+        <a href="#work">Work</a>
+        <a href="#studio">Studio</a>
+        <a href="#inquiries">Inquiries</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <img class="hero-image" src="assets/hero-studio.png" alt="A contemporary artist studio with canvases, sculpture, and pigment in warm window light.">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Selected works and studio practice</p>
+          <h1 id="hero-title">Art Website</h1>
+          <p class="hero-copy">
+            A living portfolio for tactile abstraction, sculptural studies, and quiet material experiments.
+          </p>
+          <div class="hero-actions" aria-label="Featured actions">
+            <a class="button primary" href="#work">View Work</a>
+            <a class="button secondary" href="#inquiries">Request Portfolio</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="intro-band" aria-label="Portfolio summary">
+        <p>Painting</p>
+        <p>Ceramic Objects</p>
+        <p>Textile Studies</p>
+        <p>Commissions</p>
+      </section>
+
+      <section class="section" id="work" aria-labelledby="work-title">
+        <div class="section-heading">
+          <p class="eyebrow">Current selection</p>
+          <h2 id="work-title">Material-led work for considered spaces</h2>
+        </div>
+
+        <div class="filter-bar" aria-label="Filter works">
+          <button class="filter-button active" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter-button" type="button" data-filter="painting" aria-pressed="false">Painting</button>
+          <button class="filter-button" type="button" data-filter="object" aria-pressed="false">Objects</button>
+          <button class="filter-button" type="button" data-filter="textile" aria-pressed="false">Textile</button>
+        </div>
+
+        <div class="work-grid" aria-live="polite">
+          <article class="work-card" data-category="painting">
+            <img src="assets/work-abstract.png" alt="Abstract mixed-media painting with translucent washes, graphite marks, red, green, and cobalt accents.">
+            <div class="work-meta">
+              <p class="work-type">Painting</p>
+              <h3>Field Notes in Red</h3>
+              <p>Layered pigment, graphite, and paper texture.</p>
+            </div>
+          </article>
+
+          <article class="work-card" data-category="object">
+            <img src="assets/work-ceramic.png" alt="Hand-built ceramic vessel with cobalt and charcoal markings on a simple plinth.">
+            <div class="work-meta">
+              <p class="work-type">Object</p>
+              <h3>Cobalt Vessel Study</h3>
+              <p>Stoneware, oxide marks, and hand-shaped edges.</p>
+            </div>
+          </article>
+
+          <article class="work-card" data-category="textile">
+            <img src="assets/work-textile.png" alt="Textile wall piece made from layered linen, stitched paper, ink stains, and hand-dyed panels.">
+            <div class="work-meta">
+              <p class="work-type">Textile</p>
+              <h3>Stitched Weather</h3>
+              <p>Linen, ink, dyed panels, and visible handwork.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="studio-section" id="studio" aria-labelledby="studio-title">
+        <div>
+          <p class="eyebrow">Studio notes</p>
+          <h2 id="studio-title">Texture, restraint, and a little risk</h2>
+        </div>
+        <div class="studio-copy">
+          <p>
+            The work begins with surfaces that hold evidence: paper fibers, clay pressure, linen seams,
+            pigment blooms, erased lines, and edges that remember the hand.
+          </p>
+          <p>
+            Each series is built for close looking, from intimate studies to larger pieces suited for homes,
+            hospitality spaces, and small collections.
+          </p>
+        </div>
+      </section>
+
+      <section class="inquiry-section" id="inquiries" aria-labelledby="inquiry-title">
+        <div class="inquiry-copy">
+          <p class="eyebrow">Inquiries</p>
+          <h2 id="inquiry-title">Available works, commissions, and studio visits</h2>
+          <p>
+            Share the scale, mood, or material direction you have in mind. The studio will follow up with
+            current availability and a concise portfolio.
+          </p>
+        </div>
+        <form class="inquiry-form" action="mailto:hello@artwebsite.studio" method="post" enctype="text/plain">
+          <label>
+            Name
+            <input name="name" autocomplete="name" required>
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" autocomplete="email" required>
+          </label>
+          <label>
+            Interest
+            <select name="interest">
+              <option>Available work</option>
+              <option>Commission</option>
+              <option>Studio visit</option>
+              <option>Press or collaboration</option>
+            </select>
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="5" required></textarea>
+          </label>
+          <button class="button primary form-submit" type="submit">Send Inquiry</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Art Website</p>
+      <p>Original works, editions, and commissions.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
